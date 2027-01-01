@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        function fun(){
+            let confirm=confirm('R is rady?')
+            if (confirm==true){
+                a=prompt("Enter N1")
+                b=prompt("Enter N2")
+                c=parseInt(a)+parseInt(b)
+                alert("sum is : "+c)
+            }
+            else{
+                alert("Kindly agree to start")
+            }
+        }
+    </script>
+</head>
+<body>
+        <input type="button" onclick="fun()" value="click"/>
+
+</body>
+</html>

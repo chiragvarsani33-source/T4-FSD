@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    //<script>
+        // localstorage.setItem("username","Zaid");
+        // localstorage.setItem("Age","19");
+        // let user = sessionStorage.getItem("username");
+        // let age = sessionStorage.getItem("username");
+
+    
+        // console.log(user,age);
+        // sessionStorage.
+
+
+    //</script>
+
+</head>
+<body>
+    <h2>login Demo</h2>
+    <input type="text" id="username" placeholder="Enter username">
+    <button onclick="saveUser">Save</button>
+    <button onclick="showUser">Show</button>
+    <button onclick="clearData">Clear data</button>
+    <p id="output"></p>
+<script>
+   function saveUser(){
+    let user = document.getElementById("username").value
+    localstorage.setItem("username","User");
+    document.getElementById("output").innerHTML="Username Stored in local Storage";
+   }
+
+   function showUser(){
+    let user = localStorage.getItem("username");
+    document.getElementById("output").innerHTML="local "+user;
+   }
+   
+   function cleardata(){
+    localStorage.clear();
+    document.getElementById("output").innerHTML="local "+user;
+   }
+
+</script>
+</body>
+</html>

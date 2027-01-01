@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let order=new Promise ((resolve,reject)=>{
+            let success=true;
+            setTimeout(()=>{
+                if(success){
+                    resolve("order complete")
+                
+                }
+                else{
+                    reject("order failed")
+                }
+            },500)
+        })
+        order
+        .then(result=>console.log(result))
+        .catch(err=>console.log(err))
+        .finally(()=>console.log("finsihed"))
+
+        console.log("hellowwwwwww")
+    </script>
+</body>
+</html>

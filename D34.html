@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    username:<input type="text" id="a">
+    <button onclick="saveu()">Save</button>
+    <button onclick="showu()">Show</button>
+    <button onclick="del()">Delete</button>
+    <p id="demo"></p>
+    <script>
+        function saveu(){
+            let user=document.getElementById('a').value
+            localStorage.setItem('username',user)
+            sessionStorage.setItem('username',user)
+        }
+
+        function showu()
+        {
+            let locald=localStorage.getItem('username')
+            let sessd=sessionStorage.getItem('username')
+            document.getElementById('demo').innerHTML="localStoragevalue "+locald+"<br> sessionStorage value "+sessd
+        }
+    </script>
+</body>
+</html>

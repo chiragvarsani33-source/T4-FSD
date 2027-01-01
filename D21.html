@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" value="hello" id="abc" onchange="fun()">
+    <input type="text" value="how r u?" id="pqr" oninput="fun2()">
+    <input type="text" value="hello" id="xyz" onblur="fun3()">
+    <script>
+        function fun(){
+          let x=document.querySelector("#abc")  
+          x.value=x.value.toUpperCase()
+        }
+        function fun1(){
+            let y=document.getElementById('#pqr')
+            y.style.backgroundColor='yellow'
+        }
+        function fun2(){
+            let z=document.querySelector('#pqr')
+            z.value=z.value.toLowerCase()
+        }
+        function fun3(){
+            let d=document.getElementById("xyz")
+            d.style.backgroundColor='pink'
+        }
+    </script>
+    
+</body>
+</html>

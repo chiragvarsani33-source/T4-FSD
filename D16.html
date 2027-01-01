@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <div>
+        <p> i am inside the div</p>
+    </div>
+    <p> i am autside the div</p>
+    
+    <input type="button" onclick="fun()" value="change"/>
+    <script>
+        function fun(){
+             var obj=document.querySelectorAll('div p')
+            for(let i of obj)
+            {
+                i.innertext="<h1> change all </h1>"
+            }
+            
+        }
+    </script>
+</body>
+</html>

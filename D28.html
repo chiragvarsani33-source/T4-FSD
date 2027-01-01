@@ -1,0 +1,25 @@
+# must contail only latters and atleast one letter or more latter are allow
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+</head>
+<body>
+    <input type="text" id="a">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun()
+        {
+            pat=/^[A-Z a-z]+$/
+            u=document.getElementById('a').value
+            if(pat.test(u)){
+                alert('perfect')
+            }
+            else{
+                alert('not valid')
+            }
+        }
+    </script>
+</body>
+</html>

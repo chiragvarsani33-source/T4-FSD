@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="a">
+    <input type="text" id="b">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun()
+        {
+            u= document.getElementById("a").value
+            p= document.getElementById("b").value
+            pat1= /^[^@_\d].*$/
+            pat2= /^.{6,12}$/
+            
+            if (!pat1.test(u)) 
+            {
+                alert("Username should not start with _, @ or number")
+            }
+            else if (!pat2.test(p)) 
+            {
+                alert("Password must be 6 to 12 characters")
+            }
+            else
+            {
+            alert("Login Successful")
+            }
+        }
+    </script>
+</body>
+</html>

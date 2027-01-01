@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+</head>
+<body>
+    <input type="text" id="a">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun()
+        {
+            pat=/abc/
+            u=document.getElementById('a').value
+            if(pat.test(u)){
+                alert('perfect')
+            }
+            else{
+                alert('not valid')
+            }
+        }
+    </script>
+</body>
+</html>

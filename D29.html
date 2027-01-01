@@ -1,0 +1,28 @@
+# create a validation in password length minimum length 8 char and 1 spacial char requir
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+</head>
+<body>
+    <input type="text" id="a">
+    <input type="submit" onclick="fun()">
+    <script>
+        function fun()
+        {
+            pat=/\W/
+            u=document.getElementById('a').value
+            if(u.length<8){
+                alert('length must be greater than 8')
+            }
+            else if(pat.test(u)==0){
+                alert('must contain spacial character')
+            }
+            else{
+                alert('perfect')
+            }
+        }
+    </script>
+</body>
+</html>

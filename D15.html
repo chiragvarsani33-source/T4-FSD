@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+    <p>para1</p>
+    <p id="abc">para2</p>
+    <p class="x">para3</p>
+    <p class="x">para4</p>
+    <p class="x">para5</p>
+    <input type="button" onclick="fun()" value="change"/>
+    <script>
+        function fun(){
+             var obj=document.getElementsByClassName('x')
+            for(let i=0;i<obj.length;i++)
+            {
+                obj[i].innerHTML="Change in all"
+            }
+            
+        }
+    </script>
+</body>
+</html>

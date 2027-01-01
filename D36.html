@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fun()
+        {
+
+        
+        let order=new Promise ((resolve,reject)=>{
+            let success=true;
+            setTimeout(()=>{
+                if(success){
+                    resolve("order complete")
+                
+                }
+                else{
+                    reject("order failed")
+                }
+            },5000)
+        })
+    }
+        async function fun2(){
+            try{
+                let result=await fun()
+                console.log(result)
+            }
+            catch(err){
+                console.log(err)
+            }
+        }
+        fun2()
+        console.log("helowwwwwwwww")
+    </script>
+</body>
+</html>

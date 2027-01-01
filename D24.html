@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+</head>
+<body>
+    <form name="f1" onsubmit="fun(this)">
+        <input type="text" name="n1" id="a">
+        <input type="text" name="n2" id="b">
+        <input type="submit">
+    </form>
+
+    <script>
+        function fun()
+        {
+            let x=document.forms['f1']['n1'].value
+            alert(x)
+        }
+    </script>
+</body>
+</html>

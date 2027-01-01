@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fun()
+        {
+            let x=document.querySelector("#abc")
+            x.value=x.value.toUpperCase()
+        }
+
+        function fun1()
+        {
+            let y=document.getElementById("pqr")
+            y.style.backgroundColor="yellow"
+        }
+
+        function fun2()
+        {
+           let z=document.querySelector("#xyz")
+            z.value=z.value.toLowerCase()
+        }
+
+         function fun3()
+        {
+            let d=document.getElementById("pqr")
+            d.style.color="blue"
+        }
+    
+    </script>
+    1. Convert to Uppercase (onchange)
+    <div><input type="text" value="hello" id="abc" onchange="fun()"></div>
+    2. Focus & Input Events
+    <div><input type="text" value="how r u?" id="pqr" onfocus="fun1()" oninput="fun3()"></div>
+    3. Convert to Lowercase (onblur)
+    <div><input type="text" value="hello" id="xyz" onblur="fun2()"></div>
+</body>
+</html>
